@@ -34,7 +34,8 @@ The dataset is designed to refresh automatically via GitHub Actions.
 | Achievers | SWE Co-op - Winter 2027 | Toronto, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/achievers/e0700fce-b33b-435a-ab90-84bbd677e181) | 3mo |
 | Magnet Forensics | SWE Co-op (Winter 2027) | Waterloo, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) | 3mo |
 | Kepler | SWE Intern (January 2027) | Toronto, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) | 2mo |
-| Kepler | Embedded SWE Intern (May 2027) (4 - 12 months) | Toronto, Ontario, Canada | 4 - 12 months | No | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) | 1d |
+| Kepler | Embedded SWE Intern (May 2027) (4 - 12 months) | Toronto, Ontario, Canada | 4 - 12 months | No | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) | 2d |
+| Kepler | Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months) | Toronto, Ontario, Canada | 8 month | No | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | 1d |
 
 ## Quick start
 
