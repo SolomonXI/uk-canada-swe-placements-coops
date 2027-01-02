@@ -29,13 +29,13 @@ The dataset is designed to refresh automatically via GitHub Actions.
 | Magnet Forensics | SWE Co-op (Fall 2026) | Waterloo, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/magnetforensics/b9fdce72-4c58-46bb-b7e2-b4bdc90390e5) | 9mo |
 | Magnet Forensics | SWE Engineer in Test Co-op (Fall 2026) | Waterloo, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/magnetforensics/f125c8e7-052d-430d-b857-ceba1037f809) | 9mo |
 | Acceldata | SWE Co-op | Kitchener, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4) | 3y |
-| Kepler | Embedded SWE Intern (January 2027) (4 months) | Toronto, Ontario, Canada | 4 month | No | [Apply](https://jobs.lever.co/kepler/2ad02ce3-1d56-4aee-9f1d-5199c780c0c1) | 4mo |
+| Kepler | Embedded SWE Intern (January 2027) (4 months) | Toronto, Ontario, Canada | 4 month | No | [Apply](https://jobs.lever.co/kepler/2ad02ce3-1d56-4aee-9f1d-5199c780c0c1) | 5mo |
 | Magnet Forensics | Magnet Forensics jobs | Toronto, Ontario, Canada | Unknown | Yes | [Apply](https://jobs.lever.co/magnetforensics?commitment=Co-op) | Unknown |
 | Achievers | SWE Co-op - Winter 2027 | Toronto, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/achievers/e0700fce-b33b-435a-ab90-84bbd677e181) | 4mo |
 | Magnet Forensics | SWE Co-op (Winter 2027) | Waterloo, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) | 4mo |
 | Kepler | SWE Intern (January 2027) | Toronto, Ontario, Canada | Unknown | No | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) | 3mo |
-| Kepler | Embedded SWE Intern (May 2027) (4 - 12 months) | Toronto, Ontario, Canada | 4 - 12 months | No | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) | 10d |
-| Kepler | Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months) | Toronto, Ontario, Canada | 8 month | No | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | 9d |
+| Kepler | Embedded SWE Intern (May 2027) (4 - 12 months) | Toronto, Ontario, Canada | 4 - 12 months | No | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) | 11d |
+| Kepler | Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months) | Toronto, Ontario, Canada | 8 month | No | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | 10d |
 
 ## Quick start
 
